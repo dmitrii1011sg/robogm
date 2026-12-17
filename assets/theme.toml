@@ -1,0 +1,65 @@
+[player]
+bg = "black"
+fg = "cyan"
+glyph = "@ "
+
+[enemy]
+bg = "black"
+fg = "magenta"
+glyph = "E "
+
+[enemy_highlight]
+bg = "yellow"
+fg = "black"
+glyph = "E "
+
+[factory_visible]
+bg = "black"
+fg = "yellow"
+glyph = "F "
+
+[factory_explored]
+bg = "black"
+fg = "dark_gray"
+glyph = "F "
+
+[wall_visible]
+bg = "black"
+fg = "light_gray"
+glyph = "##"
+
+[wall_explored]
+bg = "black"
+fg = "dark_gray"
+glyph = "::"
+
+[wall_highlight]
+bg = "red"
+fg = "yellow"
+glyph = "##"
+
+[floor_visible]
+bg = "black"
+fg = "dark_gray"
+glyph = ". "
+
+[floor_explored]
+bg = "black"
+fg = "black"
+glyph = "  "
+
+[status_single]
+bg = "green"
+fg = "black"
+glyph = "? "
+
+[status_multi]
+bg = "yellow"
+fg = "black"
+glyph = "! "
+
+[cursor]
+bg = "cyan"
+fg = "black"
+glyph = "<>"
+

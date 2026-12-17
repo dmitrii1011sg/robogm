@@ -1,0 +1,17 @@
+[controls]
+ToggleHighlightImpassable = "3"
+OpenInventory = "i"
+MoveDown = "s"
+ToggleHighlightMovementCost = "1"
+Select = "Enter"
+ToggleHighlightStatuses = "4"
+MoveLeft = "a"
+Back = "Esc"
+MoveUp = "w"
+ToggleStandard = "0"
+Quit = "q"
+OpenHelp = "h"
+OpenAbilities = "e"
+MoveRight = "d"
+ToggleHighlightEnemies = "2"
+
